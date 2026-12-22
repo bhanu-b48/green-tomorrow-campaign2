@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NoteShare - Share Knowledge</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7ff;
+    color: #222;
+}
+
+header {
+    background: #ffffff;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #5145cd;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #5145cd;
+}
+
+.hero {
+    min-height: 420px;
+    padding: 90px 8%;
+    background: linear-gradient(120deg, #5145cd, #8875ed);
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #5145cd;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #eeeaff;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    color: #5145cd;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: #5145cd;
+    margin-bottom: 12px;
+}
+
+.search-box {
+    margin: 25px auto;
+    max-width: 600px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+.materials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.material-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.material-card h3 {
+    margin-bottom: 12px;
+    color: #5145cd;
+}
+
+.download {
+    display: inline-block;
+    margin-top: 15px;
+    background: #5145cd;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.download:hover {
+    background: #392fa8;
+}
+
+.upload-area {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #ddd;
+}
+
+.upload-area input {
+    margin: 15px;
+    max-width: 100%;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.contact-form textarea {
+    height: 120px;
+}
+
+.contact-form button {
+    background: #5145cd;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+footer {
+    background: #211c48;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 7px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NoteShare</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#materials">Materials</a>
+        <a href="#upload">Upload</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <h1>Share Knowledge, Grow Together!</h1>
+    <p>Find notes, previous question papers and study materials in one place.</p>
+    <a href="#materials" class="btn">Explore Materials</a>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>About NoteShare</h2>
+    <p>
+        NoteShare is a student-friendly educational platform designed
+        to make learning easier. Students can discover, share and access
+        study materials, notes, PDFs and previous examination papers.
+        Our mission is to encourage collaborative learning and make
+        quality educational resources accessible to everyone.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>📚 Study Materials</h3>
+            <p>Access useful notes and subject-wise learning resources.</p>
+        </div>
+
+        <div class="card">
+            <h3>📄 Previous Papers</h3>
+            <p>Prepare for examinations using previous question papers.</p>
+        </div>
+
+        <div class="card">
+            <h3>📤 Share Notes</h3>
+            <p>Share your study materials with other students.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔍 Easy Search</h3>
+            <p>Find learning resources quickly using search.</p>
+        </div>
+    </div>
+</section>
+
+<!-- MATERIALS -->
+<section id="materials">
+    <h2>Available Study Materials</h2>
+    <p>Search for your required subject.</p>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+        placeholder="Search materials..."
+        onkeyup="searchMaterials()">
+    </div>
+
+    <div class="materials" id="materialList">
+
+        <div class="material-card">
+            <h3>C Programming</h3>
+            <p>Basic concepts and programming notes.</p>
+            <a class="download" href="https://www.tutorialspoint.com/cprogramming/cprogramming_tutorial.pdf" target="_blank">View PDF</a>
+        </div>
+
+        <div class="material-card">
+            <h3>Java Programming</h3>
+            <p>Java fundamentals and examples.</p>
+            <a class="download" href="https://docs.oracle.com/javase/tutorial/java/javaOO/index.html" target="_blank">View Notes</a>
+        </div>
+
+        <div class="material-card">
+            <h3>Python Programming</h3>
+            <p>Python basics and practical examples.</p>
+            <a class="download" href="https://docs.python.org/3/tutorial/" target="_blank">View Notes</a>
+        </div>
+
+        <div class="material-card">
+            <h3>Mathematics</h3>
+            <p>Important formulas and concepts.</p>
+            <a class="download" href="https://openstax.org/subjects/math" target="_blank">View Materials</a>
+        </div>
+
+        <div class="material-card">
+            <h3>Data Structures</h3>
+            <p>Arrays, linked lists, stacks and queues.</p>
+            <a class="download" href="https://www.geeksforgeeks.org/data-structures/" target="_blank">View Notes</a>
+        </div>
+
+        <div class="material-card">
+            <h3>Question Papers</h3>
+            <p>Practice examination questions.</p>
+            <a class="download" href="https://www.previousquestionpapers.com/" target="_blank">Explore Papers</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+    <h2>How It Works</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>1. Explore</h3>
+            <p>Browse available study materials.</p>
+        </div>
+
+        <div class="card">
+            <h3>2. Download</h3>
+            <p>Open useful notes and learning resources.</p>
+        </div>
+
+        <div class="card">
+            <h3>3. Share</h3>
+            <p>Select and share your own study files.</p>
+        </div>
+    </div>
+</section>
+
+<!-- UPLOAD -->
+<section id="upload">
+    <h2>Upload Study Materials</h2>
+
+    <div class="upload-area">
+        <p>Select a PDF or document from your device.</p>
+
+        <input type="file" id="fileInput"
+        accept=".pdf,.doc,.docx,.ppt,.pptx">
+
+        <br>
+
+        <button class="download" onclick="uploadFile()">
+            Select File
+        </button>
+
+        <p id="uploadMessage"></p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-form">
+        <form onsubmit="sendMessage(event)">
+            <input type="text" id="name"
+            placeholder="Your Name" required>
+
+            <input type="email" id="email"
+            placeholder="Your Email" required>
+
+            <textarea id="message"
+            placeholder="Write your message..." required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="contactMessage"></p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>NoteShare</h3>
+    <p>Share Knowledge. Learn Together. Grow Together.</p>
+    <p>© 2026 NoteShare. All Rights Reserved.</p>
+</footer>
+
+<script>
+
+// SEARCH MATERIALS
+function searchMaterials() {
+    let input = document.getElementById("searchInput")
+        .value.toLowerCase();
+
+    let cards = document.querySelectorAll(".material-card");
+
+    cards.forEach(function(card) {
+        let text = card.innerText.toLowerCase();
+
+        card.style.display =
+            text.includes(input) ? "block" : "none";
+    });
+}
+
+// UPLOAD FILE VALIDATION
+function uploadFile() {
+    let file = document.getElementById("fileInput").files[0];
+    let message = document.getElementById("uploadMessage");
+
+    if (!file) {
+        message.innerText = "Please select a file first.";
+        message.style.color = "red";
+        return;
+    }
+
+    let allowed = /\.(pdf|doc|docx|ppt|pptx)$/i;
+
+    if (!allowed.test(file.name)) {
+        message.innerText = "Please select a supported document.";
+        message.style.color = "red";
+        return;
+    }
+
+    message.innerText =
+        "Selected successfully: " + file.name +
+        ". This demo does not upload files to a server.";
+
+    message.style.color = "green";
+}
+
+// CONTACT FORM
+function sendMessage(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    document.getElementById("contactMessage").innerText =
+        "Thank you, " + name +
+        "! Your form has been validated successfully.";
+
+    document.getElementById("contactMessage").style.color = "green";
+
+    event.target.reset();
+}
+
+</script>
+
+</body>
+</html>
